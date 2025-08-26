@@ -1,0 +1,158 @@
+/* style.css */
+
+/* BACKGROUND ANIMATION */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(-45deg, #0f172a, #1e293b, #0c4a6e, #1e40af);
+  background-size: 400% 400%;
+  animation: gradientBG 12s ease infinite;
+  color: #fff;
+  overflow: hidden;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* CONTAINER CARD */
+.container {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  padding: 40px;
+  width: 90%;
+  max-width: 400px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+  animation: slideIn 1s ease forwards;
+  opacity: 0;
+  transform: translateY(-30px);
+}
+
+@keyframes slideIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 28px;
+  color: #38bdf8;
+}
+
+/* FORM INPUTS */
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+input[type="email"],
+input[type="password"] {
+  padding: 14px;
+  margin-bottom: 18px;
+  border: none;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  font-size: 16px;
+  transition: 0.3s;
+  outline: none;
+  box-shadow: inset 0 0 0 0 transparent;
+}
+
+input:focus {
+  box-shadow: 0 0 10px #38bdf8;
+  background: rgba(255, 255, 255, 0.15);
+}
+
+input::placeholder {
+  color: #cbd5e1;
+}
+
+/* BUTTON STYLES */
+button {
+  padding: 14px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(45deg, #38bdf8, #0ea5e9);
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(56, 189, 248, 0.4);
+}
+
+#reset-pass {
+  background: linear-gradient(45deg, #f87171, #ef4444);
+  margin-bottom: 10px;
+}
+
+#reset-pass:hover {
+  box-shadow: 0 10px 20px rgba(248, 113, 113, 0.4);
+}
+
+/* BOTTOM LINK */
+p {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 15px;
+}
+
+a {
+  color: #38bdf8;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+a:hover {
+  color: #7dd3fc;
+  text-decoration: underline;
+}
+
+select {
+  padding: 14px;
+  margin-bottom: 18px;
+  border: none;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  font-size: 16px;
+  outline: none;
+}
+
+select option {
+  background: #1e293b;
+  color: white;
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 25px;
+    max-width: 95%;
+  }
+  h2 {
+    font-size: 22px;
+  }
+  input, button, select {
+    font-size: 14px;
+    padding: 12px;
+  }
+}
+

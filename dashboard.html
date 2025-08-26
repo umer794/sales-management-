@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dashboard | Firebase</title>
+  <link rel="stylesheet" href="dashboard.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
+</head>
+<body>
+
+  <!-- Dashboard Section -->
+  <section id="dashboard-section" style="display: none;">
+    <div class="dashboard-header">
+      <button id="logout-btn">Logout</button>
+      <h2>Dashboard</h2>
+      <button id="add-product-btn">Add Product</button>
+    </div>
+
+    <!-- Add Product Form -->
+    <div class="add-product-form" id="add-product-form" style="display:none;">
+      <h3>Add New Product</h3>
+      <input type="text" id="product-name" placeholder="Product Name" required />
+      <input type="text" id="product-description" placeholder="Description" required />
+      <input type="number" id="product-price" placeholder="Price" required />
+      <input type="text" id="product-image" placeholder="Image URL (optional)" />
+      <button id="submit-product">Submit Product</button>
+    </div>
+
+    <h3 style="text-align:center;">Items Fetched</h3>
+    <div class="products-container" id="products-container">
+      <!-- Products will be rendered here -->
+    </div>
+  </section>
+
+  
+  <script type="module" src="firebase-config.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script type="module" src="main.js"></script>
+</body>
+</html>
